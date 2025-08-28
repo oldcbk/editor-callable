@@ -1,0 +1,16 @@
+{
+    "name": "oldcbk.editor-callable.Editor",
+    "rootNamespace": "oldcbk.EditorCallable",
+    "references": [
+        "GUID:7f8e723ce80fc264fa81b44a81147c7c"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

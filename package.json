@@ -1,0 +1,11 @@
+{
+  "name": "com.github.oldcbk.editor-callable",
+  "version": "1.0.0",
+  "displayName": "Editor Callable Attribute",
+  "unity": "2022.3",
+  "description": "",
+  "author": {
+    "name": "oldcbk",
+    "email": "1804488625@qq.com"
+  }
+}
